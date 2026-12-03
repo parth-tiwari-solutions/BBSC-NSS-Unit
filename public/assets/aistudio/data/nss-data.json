@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "activities": [
+    {
+      "id": "act-1",
+      "title": "Campus Cleanliness & Tree Plantation Drive",
+      "date": "2026-11-15",
+      "location": "Brijlal Biyani Science College, Amravati",
+      "category": "Environment",
+      "summary": "NSS volunteers conducted campus sanitation and planted saplings across college grounds.",
+      "imageUrl": "/assets/aistudio/organizations_logo_08092026154122_27375aec.png"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "caption": "NSS Unit Orientation & Volunteer Briefing",
+      "date": "2026-11-10",
+      "imageUrl": "/assets/aistudio/organizations_logo_08092026154122_27375aec.png"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Special Winter Camp Registration Open",
+      "date": "2026-12-01",
+      "message": "Interested NSS volunteers should submit their consent forms to the Programme Officer."
+    }
+  ]
+}

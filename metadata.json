@@ -1,0 +1,6 @@
+{
+  "name": "NSS Unit — Brijlal Biyani Science College, Amravati",
+  "description": "Official web portal for the National Service Scheme (NSS) Unit of Brijlal Biyani Science College, Amravati. Motto: Not Me But You.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
